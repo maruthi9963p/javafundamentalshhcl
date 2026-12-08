@@ -5,9 +5,9 @@ public class factorial {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
-        long fact =n;
-        if(n<=1){
-            System.out.println("factorial is 1");
+        long fact =1;
+        if(n<0){
+            System.out.println("factorial is not defined");
         }
         for(int i=1;i<n;i++){
             fact = fact*i;
